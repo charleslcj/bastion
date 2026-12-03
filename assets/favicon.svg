@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132">
+  <!-- Bastion mark: shield + star + double chevron -->
+  <path d="M60 6 L110 22 V66 C110 96 90 114 60 126 C30 114 10 96 10 66 V22 Z"
+        fill="#122a44" stroke="#c9972b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M60 14 L102 28 V65 C102 90 85 106 60 116 C35 106 18 90 18 65 V28 Z"
+        fill="none" stroke="#c9972b" stroke-width="1.4" opacity="0.55"/>
+  <polygon points="60,31 63.1,39.8 72.4,40 64.9,45.6 67.6,54.5 60,49.2 52.4,54.5 55.1,45.6 47.6,40 56.9,39.8"
+           fill="#c9972b"/>
+  <path d="M36 84 L60 66 L84 84" fill="none" stroke="#c9972b" stroke-width="8" stroke-linejoin="miter"/>
+  <path d="M36 100 L60 82 L84 100" fill="none" stroke="#c9972b" stroke-width="8" stroke-linejoin="miter"/>
+</svg>

@@ -51,6 +51,27 @@ p{max-width:64ch}
 @media(max-width:1040px){.nav a.lnk{display:none}}
 @media(max-width:480px){.brand .bn{font-size:16px}.brand .bs{font-size:6.2px}.nav{gap:8px}.nav .pill{padding:8px 13px;font-size:13.5px}}
 .govband{background:var(--panel);border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted)}.govband .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-top:10px;padding-bottom:10px}.govband b{color:var(--ink)}.govband .acts{display:flex;gap:18px}.govband a{font-weight:600}
+
+/* mobile menu: a labelled Menu button that opens every destination (USWDS / GOV.UK pattern) */
+.mgov,.mmenu{display:none}
+@media(max-width:1040px){
+
+.mgov{display:inline-block;border:1px solid #c9ced6;border-radius:980px;padding:9px 14px;font-weight:600;font-size:14px;color:var(--ink);background:#fff;white-space:nowrap;text-decoration:none}
+.mmenu{display:block}
+.mmenu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;border-radius:980px;padding:9px 15px;font-weight:600;font-size:14px;background:#0c2036;color:#fff;white-space:nowrap;-webkit-user-select:none;user-select:none}
+.mmenu>summary::-webkit-details-marker{display:none}
+.mmenu[open]>summary{background:#18365a}
+.mmenu .sheet{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid #e1e4e9;box-shadow:0 24px 40px -24px rgba(12,32,54,.35);padding:8px 24px 20px;max-height:calc(100vh - 64px);overflow:auto}
+.mmenu .sheet a,.mmenu .sheet button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;padding:10px 0;border:0;border-bottom:1px solid #eceef2;background:none;font:600 17px/1.3 inherit;font-family:inherit;color:#0c2036;text-align:left;text-decoration:none;cursor:pointer}
+.mmenu .sheet a.first{font-family:"Archivo",system-ui,sans-serif;font-weight:800;font-size:20px}
+.mmenu .sheet a::after{content:"›";color:#8a94a0;font-weight:400;font-size:22px}
+.mmenu .sheet .cta{margin-top:16px;justify-content:center;border:0;border-radius:980px;background:#0c2036;color:#fff;min-height:50px}
+.mmenu .sheet .cta::after{content:none}
+.mmenu .sheet .tel{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:15px}
+}
+@media(max-width:380px){.mgov{padding:8px 11px;font-size:13px}.mmenu>summary{padding:9px 12px}}
+.topbar .wrap{position:relative}.topbar .mmenu{order:3}
+@media(max-width:560px){.brand>span{display:none}.mmenu .mlabel{display:none}.mmenu>summary{padding:11px 13px}}
 /* hero */
 .hero{display:grid;grid-template-columns:1fr 1.02fr;gap:48px;align-items:center;padding:72px 0 40px}
 .hero>*{min-width:0}
@@ -163,6 +184,7 @@ footer{color:var(--muted);font-size:12.5px;padding:40px 0 48px;display:flex;flex
     <a class="lnk" href="/consulting.html">Consulting</a>
     <a class="lnk" href="/capability-statement.html">Capability Statement</a>
     <a class="lnk" href="/carriers.html">Carriers</a>
+    <details class="mmenu" id="mmenu"><summary aria-label="Menu"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M1 1h16M1 7h16M1 13h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="mlabel">Menu</span></summary><nav class="sheet" aria-label="Site"><a class="first" href="#contracting">Government Contracting</a><a href="#how">Partner Program: how it works</a><a href="/">Home</a><a href="/consulting.html">Management Consulting</a><a href="/capability-statement.html">Capability Statement</a><a href="/carriers.html">Carriers</a><a href="#teaming">Teaming inquiry</a><a class="tel" href="tel:+12137889999">(213) 788-9999</a><a class="cta" href="https://bastionserve.com/join">Join for US$87 a month</a></nav></details>
     <a class="pill" href="https://portal.bastionserve.com/member">Partner login</a>
     <a class="pill primary" href="https://bastionserve.com/join">Join</a>
   </div>
@@ -403,6 +425,14 @@ if(!reduce&&"IntersectionObserver" in window){
 $("q1ok").addEventListener("click",function(){$("q1s").textContent="Approved · ready for you to send from your own email";$("q1s").className="status done"});
 $("q1hold").addEventListener("click",function(){$("q1s").textContent="Sent back · it won't be proposed again";$("q1s").className="status held"});
 $("q2ok").addEventListener("click",function(){$("q2s").textContent="Marked as yours · reminder set for Thursday";$("q2s").className="status done"});
+})();
+</script>
+<script>
+(function(){var m=document.getElementById('mmenu');if(!m)return;
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}});
+document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false});
+m.querySelector('.sheet').addEventListener('click',function(e){var a=e.target.closest('a');if(a)m.open=false});
+var l=document.getElementById('langToggle2');if(l)l.addEventListener('click',function(){var b=document.getElementById('langToggle');if(b)b.click();m.open=false});
 })();
 </script>
 </body>

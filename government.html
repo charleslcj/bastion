@@ -1,77 +1,272 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Government Contracting — Bastion Supply &amp; Logistics | SDVOSB / DVBE Prime &amp; Teaming Contractor</title>
-<meta name="description" content="SDVOSB and California DVBE government contractor in Southern California. Logistics and facilities support, delivered through trade and carrier partners.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner Program (paid subscription) — Public Bids Matched to Your Company | Bastion Supply &amp; Logistics</title>
+<meta name="description" content="Bastion's partner program: public solicitations matched to your industry codes and service area, checked and explained, every month. US$87 a month, cancel any time. Government contracting details for agencies and primes are on the same page.">
 <link rel="canonical" href="https://bastionserve.com/government.html">
-<link rel="stylesheet" href="/assets/chrome.css">
-<style>
-:root{--ink:#12161c;--mut:#5b6672;--line:#e3e7ec;--gold:#c9972b;--bg:#fff;--soft:#f7f8fa}
-@media(prefers-color-scheme:dark){:root{--ink:#e8ecf1;--mut:#9aa5b1;--line:#2a313a;--bg:#0f1319;--soft:#161c24}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);
- font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC",sans-serif}
-.wrap{max-width:780px;margin:0 auto;padding:0 20px}
-header .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.brand{font-weight:700;letter-spacing:.06em;font-size:14px}
-.brand a{color:inherit;text-decoration:none}
-nav{margin-left:auto;font-size:14px}
-nav a{color:var(--mut);text-decoration:none;margin-left:18px}
-nav a:hover{color:var(--gold)}
-h1{font-size:30px;line-height:1.25;margin:36px 0 10px}
-.lede{color:var(--mut);font-size:17px;margin:0 0 8px}
-.cred{font:12.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mut);
- background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:22px 0}
-h2{font-size:19px;margin:34px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
-ol{padding-left:22px}
-li{margin:14px 0}
-li b{display:block}
-.note{color:var(--mut);font-size:14.5px}
-.card{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0}
-label{display:block;font-size:13.5px;color:var(--mut);margin:14px 0 5px}
-input,textarea,select{width:100%;padding:10px 12px;font:15px/1.4 inherit;color:var(--ink);
- background:var(--bg);border:1px solid var(--line);border-radius:7px}
-textarea{min-height:78px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:560px){.row{grid-template-columns:1fr}}
-button{margin-top:20px;padding:12px 22px;font-size:15px;font-weight:600;color:#12161c;
- background:var(--gold);border:0;border-radius:7px;cursor:pointer}
-button:hover{filter:brightness(1.06)}
-a.mail{color:var(--gold);font-weight:600}
-ul.plain{padding-left:20px}ul.plain li{margin:8px 0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media(max-width:640px){.two{grid-template-columns:1fr}}
-.card h3{margin:0 0 8px;font-size:16px}
-.card p{margin:0;font-size:14.5px;color:var(--mut)}
-</style>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/archivo-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Archivo";font-style:normal;font-weight:900;font-display:swap;src:url("/assets/fonts/archivo-latin-900-normal.woff2") format("woff2")}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:800;font-display:swap;src:url("/assets/fonts/archivo-latin-800-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2")}
+:root{color-scheme:light;--bg:#fff;--panel:#f5f5f7;--panel2:#ebedf1;--ink:#0c2036;--muted:#55606d;--line:#e1e4e9;--blue:#1d5aa8;--accent:#c8972b;--accent-t:#8a6416;--ok:#2e9e62;--warn:#9a6a00;
+--display:"Archivo",system-ui,sans-serif;--text:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.55}
+a{color:var(--blue)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;color:var(--ink)}
+h1{font-size:40px;font-size:clamp(2.2rem,1.2rem + 2.9vw,3.4rem);line-height:1.02;font-weight:900;letter-spacing:-.025em}
+h2{font-size:30px;font-size:clamp(1.9rem,1.2rem + 2.6vw,3.1rem);line-height:1.05;font-weight:900;letter-spacing:-.022em}
+h3{font-size:18px;font-weight:800;letter-spacing:-.01em}
+p{max-width:64ch}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hl{color:#a87814}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-t)}
+.muted{color:var(--muted)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:50}.skip:focus{left:8px;top:8px}
+/* top bar */
+.topbar{background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:12px;font-family:Arial,Helvetica,sans-serif;font-weight:700;text-decoration:none}
+.brand svg{width:34px;height:37px;flex:none}.brand span{white-space:nowrap}
+.brand .bn{font-size:20px;letter-spacing:.11em;color:#122a44;line-height:1}
+.brand .bs{font-size:7.6px;letter-spacing:.41em;color:#c9972b}
+.nav{display:flex;align-items:center;gap:18px;font-size:14.5px}
+.nav a.lnk{color:var(--muted);font-weight:600;text-decoration:none;white-space:nowrap}.nav a.lnk:hover,.nav a.lnk[aria-current]{color:var(--ink)}
+.pill{display:inline-block;border-radius:980px;padding:10px 20px;font-weight:600;font-size:14.5px;text-decoration:none;white-space:nowrap;border:1px solid #c9ced6;background:#fff;color:var(--ink);cursor:pointer;font-family:inherit}
+.pill:hover{border-color:var(--ink)}
+.pill.primary{background:var(--ink);border-color:var(--ink);color:#fff}.pill.primary:hover{background:#18365a}
+.pill.big{padding:15px 28px;font-size:17px}
+@media(max-width:1040px){.nav a.lnk{display:none}}
+@media(max-width:480px){.brand .bn{font-size:16px}.brand .bs{font-size:6.2px}.nav{gap:8px}.nav .pill{padding:8px 13px;font-size:13.5px}}
+.govband{background:var(--panel);border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted)}.govband .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-top:10px;padding-bottom:10px}.govband b{color:var(--ink)}.govband .acts{display:flex;gap:18px}.govband a{font-weight:600}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1.02fr;gap:48px;align-items:center;padding:72px 0 40px}
+.hero>*{min-width:0}
+.lede{font-size:20px;line-height:1.45;color:var(--muted);margin-top:18px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.price{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin-top:14px}
+.sublinks{margin-top:16px;font-size:15px;display:flex;flex-wrap:wrap;gap:8px 20px}
+.sublinks a{font-weight:600}
+/* dark feature tile with the worked example */
+.scan{--panel:#0f1b2c;--panel2:#132338;--ink:#eaf0f8;--muted:#9db0c8;--line:#253752;--navy:#8fb8ea;--accent:#f0a44a;--ok:#63c98f;--warn:#f0c15e;color:var(--ink);position:relative;border-radius:24px;background:linear-gradient(180deg,var(--panel2),var(--panel));overflow:hidden;box-shadow:0 30px 60px -30px rgba(12,32,54,.45)}
+.scan-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.live{display:inline-flex;align-items:center;gap:7px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pulse 1.6s ease-in-out infinite}
+.pp{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:6px;padding:3px 9px;font-family:var(--mono);font-size:11.5px;cursor:pointer}
+.stream{height:74px;overflow:hidden;border-bottom:1px solid var(--line);-webkit-mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent)}
+.stream ul{list-style:none;padding:6px 16px;display:flex;flex-direction:column;gap:5px;animation:scroll 16s linear infinite}
+.stream li{font-family:var(--mono);font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stream li b{color:var(--navy);font-weight:500}
+.focus{padding:18px;display:flex;flex-direction:column;gap:12px}
+.focus .meta{font-family:var(--mono);font-size:11.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px}
+.focus .title{font-family:var(--display);font-weight:800;font-size:18px;line-height:1.25;min-height:2.5em;color:var(--ink)}
+.checks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.chk{border:1px solid var(--line);border-radius:10px;padding:8px 9px;font-size:12px;position:relative;transition:border-color .35s,background .35s;min-height:64px}
+.chk small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.chk .tick{position:absolute;top:7px;right:8px;font-family:var(--mono);font-size:12px;color:var(--line);transition:color .35s,transform .35s}
+.chk.on{border-color:var(--ok);background:rgba(99,201,143,.1)}.chk.on .tick{color:var(--ok);transform:scale(1.25)}
+.chk.on.warn{border-color:var(--warn);background:rgba(240,193,94,.1)}.chk.on.warn .tick{color:var(--warn)}
+.result{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.score{display:flex;align-items:baseline;gap:8px}
+.score b{font-family:var(--display);font-weight:900;font-size:46px;line-height:1}
+.score span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.meter{flex:1;min-width:120px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--accent));transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.stamp{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--accent);border:1.5px solid var(--accent);border-radius:6px;padding:5px 9px;transform:rotate(-3deg) scale(.9);opacity:.25;transition:transform .35s cubic-bezier(.3,1.6,.5,1),opacity .25s}
+.stamp.on{transform:rotate(-3deg) scale(1);opacity:1}
+.route{font-size:13px;color:var(--muted);border-left:3px solid var(--accent);padding-left:10px;min-height:3.1em}
+.sweep{position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);animation:sweep 3.2s ease-in-out infinite;pointer-events:none}
+.exnote{font-family:var(--mono);font-size:10.5px;color:var(--muted);padding:0 18px 14px}
+/* sections */
+section{padding:96px 0 8px}
+.head{display:flex;flex-direction:column;gap:10px;margin-bottom:32px;max-width:860px}
+.head p{font-size:19px;line-height:1.45;color:var(--muted);max-width:60ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.fact{background:var(--panel);border-radius:18px;padding:24px}
+.fact b{display:block;font-family:var(--display);font-weight:900;font-size:36px;line-height:1.05;letter-spacing:-.02em}
+.fact>span{font-size:14.5px;color:var(--muted)}
+.pipe{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.pipe::before{content:"";position:absolute;left:3%;right:3%;top:19px;height:2px;background:var(--line)}
+.pipe .runner{position:absolute;top:14px;left:3%;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(200,151,43,.25);animation:run 7s cubic-bezier(.6,0,.4,1) infinite}
+.stage{position:relative;padding-top:46px;display:flex;flex-direction:column;gap:6px}
+.stage .n{position:absolute;top:6px;left:0;width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--mono);font-size:11px;z-index:1}
+.stage p{font-size:14.5px;color:var(--muted)}
+.queue{display:grid;grid-template-columns:1fr 1fr;gap:14px}.queue>*{min-width:0}
+.card{background:var(--panel);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.card pre{white-space:pre-wrap;font-family:var(--mono);font-size:12.5px;background:#fff;border:1px solid var(--line);padding:12px;border-radius:12px;min-height:5.4em}
+.caret::after{content:"▌";color:var(--accent);animation:blink 1s steps(1) infinite}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:11px;border:1px solid #c9ced6;border-radius:6px;padding:2px 7px;color:var(--muted);background:#fff}
+.chip.warn{color:var(--warn);border-color:#d9b866}
+.status{font-family:var(--mono);font-size:12px;color:var(--muted)}.status.done{color:var(--ok)}.status.held{color:var(--warn)}
+.terms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.term{border-top:2px solid var(--ink);padding-top:12px}
+.term b{display:block;font-family:var(--display);font-size:18px;font-weight:800;margin-bottom:4px}
+.term span{font-size:14.5px;color:var(--muted)}
+.band{margin-top:56px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding:40px;border-radius:28px;background:var(--ink);color:#fff}
+.band h2{color:#fff;font-size:28px;font-size:clamp(1.6rem,1.1rem + 1.8vw,2.4rem)}
+.band p{color:#c7d2df;margin-top:8px}
+.band .pill{border-color:#fff}.band .pill.primary{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.band .acts{display:flex;flex-wrap:wrap;gap:12px}
+.sep{font-size:13.5px;color:var(--muted);margin-top:18px;max-width:80ch}
+/* contracting details */
+details.gov{margin-top:28px;border-radius:24px;background:var(--panel)}
+details.gov>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;font-family:var(--display);font-weight:800;font-size:20px}
+details.gov>summary::-webkit-details-marker{display:none}
+details.gov>summary .pill{pointer-events:none}
+details.gov[open]>summary .more{display:none}details.gov:not([open])>summary .less{display:none}
+.govbody{padding:4px 26px 30px}
+.govbody h2{font-size:24px;letter-spacing:-.01em;margin:34px 0 10px}
+.govbody h3{margin-bottom:6px}
+.govbody p{margin:10px 0}
+.govbody .cred{font-family:var(--mono);font-size:12.5px;line-height:1.9;background:#fff;border-radius:14px;padding:16px 18px}
+.govbody .note{color:var(--muted);font-size:14.5px}
+.govbody .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.govbody .card{background:#fff;gap:6px;padding:20px}.govbody .card p{font-size:14.5px;color:var(--muted);margin:0}
+.govbody ul.plain{padding-left:20px}.govbody ul.plain li{margin:8px 0}
+.govbody a.mail{font-weight:600}
+.govbody label{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.govbody input,.govbody textarea,.govbody select{width:100%;padding:11px 12px;font:15.5px/1.4 inherit;font-family:inherit;color:var(--ink);background:#fff;border:1px solid #b9c0ca;border-radius:12px}
+.govbody textarea{min-height:96px}
+.govbody .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.govbody button{margin-top:20px;padding:13px 26px;font:600 15px inherit;font-family:inherit;color:#fff;background:var(--ink);border:0;border-radius:980px;cursor:pointer}
+footer{color:var(--muted);font-size:12.5px;padding:40px 0 48px;display:flex;flex-direction:column;gap:6px}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(99,201,143,.6)}60%{box-shadow:0 0 0 7px transparent}}
+@keyframes scroll{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+@keyframes sweep{0%{top:0}50%{top:calc(100% - 2px)}100%{top:0}}
+@keyframes run{0%{left:3%}18%{left:3%}100%{left:calc(97% - 12px)}}
+@keyframes blink{50%{opacity:0}}
+@media(max-width:900px){.hero,.queue{grid-template-columns:1fr}.pipe{grid-template-columns:1fr 1fr}.pipe::before,.pipe .runner{display:none}.terms{grid-template-columns:1fr 1fr}.checks{grid-template-columns:1fr 1fr}.govbody .two,.govbody .row{grid-template-columns:1fr}.band{padding:28px}}
+@media(max-width:560px){.facts,.terms{grid-template-columns:1fr}details.gov>summary{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-
-<header class="bx-topbar"><div class="bx-wrap">
-  <a class="bx-brand" href="/"><svg width="30" height="33" viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M60 6 L110 22 V66 C110 96 90 114 60 126 C30 114 10 96 10 66 V22 Z" fill="#122a44" stroke="#c9972b" stroke-width="4" stroke-linejoin="round"/><path d="M60 14 L102 28 V65 C102 90 85 106 60 116 C35 106 18 90 18 65 V28 Z" fill="none" stroke="#c9972b" stroke-width="1.4" opacity="0.55"/><polygon points="60,31 63.1,39.8 72.4,40 64.9,45.6 67.6,54.5 60,49.2 52.4,54.5 55.1,45.6 47.6,40 56.9,39.8" fill="#c9972b"/><path d="M36 84 L60 66 L84 84" fill="none" stroke="#c9972b" stroke-width="8"/><path d="M36 100 L60 82 L84 100" fill="none" stroke="#c9972b" stroke-width="8"/></svg><span><span class="bn">BASTION</span><br><span class="bs">SUPPLY &amp; LOGISTICS</span></span></a>
-  <div class="bx-nav">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="/"><svg width="30" height="33" viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M60 6 L110 22 V66 C110 96 90 114 60 126 C30 114 10 96 10 66 V22 Z" fill="#122a44" stroke="#c9972b" stroke-width="4" stroke-linejoin="round"/><path d="M60 14 L102 28 V65 C102 90 85 106 60 116 C35 106 18 90 18 65 V28 Z" fill="none" stroke="#c9972b" stroke-width="1.4" opacity="0.55"/><polygon points="60,31 63.1,39.8 72.4,40 64.9,45.6 67.6,54.5 60,49.2 52.4,54.5 55.1,45.6 47.6,40 56.9,39.8" fill="#c9972b"/><path d="M36 84 L60 66 L84 84" fill="none" stroke="#c9972b" stroke-width="8"/><path d="M36 100 L60 82 L84 100" fill="none" stroke="#c9972b" stroke-width="8"/></svg><span><span class="bn">BASTION</span><br><span class="bs">SUPPLY &amp; LOGISTICS</span></span></a>
+  <div class="nav">
     <a class="lnk" href="/">Home</a>
-    <a class="lnk" href="/quote.html">Rate Request</a>
     <a class="lnk" href="/government.html" aria-current="page">Government</a>
     <a class="lnk" href="/consulting.html">Consulting</a>
-    <a class="lnk" href="/rates.html">Rate Index</a>
-    <a class="lnk" href="/carriers.html">Carriers</a>
     <a class="lnk" href="/capability-statement.html">Capability Statement</a>
-    <a class="phone" href="tel:+12137889999">(213) 788-9999</a>
-    <a class="quote" href="/quote.html">Get a Rate</a>
+    <a class="lnk" href="/carriers.html">Carriers</a>
+    <a class="pill" href="https://portal.bastionserve.com/member">Partner login</a>
+    <a class="pill primary" href="https://bastionserve.com/join">Join</a>
   </div>
-</div></header>
+</div></div>
 
-<div class="wrap">
+<div class="govband"><div class="wrap"><span><b>Agency or prime contractor?</b> SAM.gov Active · UEI YG65G9MUT8S4 · CAGE 9ZKD4 · SDVOSB #98307 · CA DVBE #2052517</span><span class="acts"><a href="#contracting">Government contracting details</a><a href="#teaming">Teaming inquiry</a></span></div></div>
 
-<h1>Government contracting — SDVOSB / DVBE prime and teaming</h1>
-<p class="lede">Bastion Supply &amp; Logistics is an SDVOSB/DVBE government contracting firm in Southern California. Facilities and logistics work is delivered through trade and carrier partners.</p>
+<main id="main" class="wrap">
+<div class="hero" id="membership">
+  <div>
+    <div class="eyebrow">Partner program · paid subscription</div>
+    <h1 id="h1" style="margin-top:12px">Public bids that fit your company, <span class="hl">checked and explained</span>, every month.</h1>
+    <p class="lede">Bastion reads public solicitations across federal, state, county and city sources, matches them to what your company already does, and tells you why each one fits. When you want to bid, we can run the bid side with you.</p>
+    <div class="cta-row">
+      <a class="pill primary big" href="https://bastionserve.com/join">Join for US$87 a month</a>
+      <a class="pill big" href="https://portal.bastionserve.com/member">Partner login</a>
+    </div>
+    <div class="price">Monthly only · cancel any time · refundable for 12 months on request</div>
+    <div class="sublinks"><a href="#how">See how a match is made</a><a href="#details">Agency or prime contractor? Government contracting details</a></div>
+  </div>
+  <div class="scan" aria-label="Animated example of one notice being matched">
+    <div class="sweep" aria-hidden="true"></div>
+    <div class="scan-top"><span class="live"><span class="dot" aria-hidden="true"></span>Reading public notices</span><button class="pp" id="pp" type="button" aria-pressed="false">Pause</button></div>
+    <div class="stream" aria-hidden="true"><ul id="stream"></ul></div>
+    <div class="focus">
+      <div class="meta"><span id="f-who">Federal agency · Sources Sought</span><span id="f-due" class="mono">closes in 12 days</span><span id="f-ind">Trucking &amp; drayage</span></div>
+      <div class="title" id="f-title">On-call container drayage, port area to regional depot</div>
+      <div class="checks" id="checks">
+        <div class="chk"><span class="tick">✓</span><small>Code</small><span></span></div>
+        <div class="chk"><span class="tick">✓</span><small>Area</small><span></span></div>
+        <div class="chk"><span class="tick">✓</span><small>Set-aside</small><span></span></div>
+        <div class="chk"><span class="tick">✓</span><small>Deadline</small><span></span></div>
+      </div>
+      <div class="result">
+        <div class="score"><b class="mono" id="f-score">92</b><span>fit score</span></div>
+        <div class="meter" aria-hidden="true"><i id="f-meter"></i></div>
+        <div class="stamp" id="f-stamp">ALERT SENT</div>
+      </div>
+      <div class="route" id="f-route"></div>
+    </div>
+    <div class="exnote">Example data that shows the format. Not live solicitations or real companies.</div>
+  </div>
+</div>
 
+<div class="facts">
+  <div class="fact"><b class="mono" data-count="4">4</b><span>checks on every match: industry code, service area, set-aside eligibility, time to deadline</span></div>
+  <div class="fact"><b class="mono"><span data-count="5">5</span>+ days</b><span>minimum time left before the deadline when an alert goes out</span></div>
+  <div class="fact"><b class="mono"><span data-count="2">2</span>+ a month</b><span>qualified alerts; under 24 in 12 months and your fees come back automatically</span></div>
+</div>
+
+<section id="how" aria-labelledby="how-h">
+  <div class="head"><div class="eyebrow">From public notice to your decision</div><h2 id="how-h">One notice, five stops</h2></div>
+  <div class="pipe">
+    <span class="runner" aria-hidden="true"></span>
+    <div class="stage"><span class="n">1</span><h3>Read</h3><p>Federal, state, county and city sources, every day.</p></div>
+    <div class="stage"><span class="n">2</span><h3>Match</h3><p>Against your industry codes, service area, certifications and job size.</p></div>
+    <div class="stage"><span class="n">3</span><h3>Explain</h3><p>Each alert says why it fits and which route is open to you: prime, sub or supplier.</p></div>
+    <div class="stage"><span class="n">4</span><h3>You decide</h3><p>Bid, pass, or ask for a go/no-go analysis, one each quarter on request.</p></div>
+    <div class="stage"><span class="n">5</span><h3>Bid side</h3><p>If you bid, we can run the paperwork with you, scoped and quoted in writing per solicitation.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="ap-h">
+  <div class="head"><div class="eyebrow">Nothing goes out unapproved</div><h2 id="ap-h">The system prepares; a person decides</h2>
+    <p>Every reply, quote and teaming note we prepare waits for your approval. Prices and signatures always come from you.</p></div>
+  <div class="queue">
+    <div class="card">
+      <div class="row"><span class="chip">Draft reply</span><span class="chip warn">Needs approval</span></div>
+      <h3>Buyer asked for your insurance certificate and W-9</h3>
+      <pre id="typed" aria-label="Draft reply">Thank you for the note. Our certificate of insurance and W-9 are attached. Please let me know if the certificate holder needs to read differently.</pre>
+      <div class="row"><button class="pill primary" type="button" id="q1ok">Approve draft</button><button class="pill" type="button" id="q1hold">Send back</button><span class="status" id="q1s" role="status">Waiting for you</span></div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="chip">Price question</span><span class="chip warn">Only you can answer</span></div>
+      <h3>Prime asks for a unit price before Friday</h3>
+      <p class="muted" style="font-size:14.5px">We never draft prices, signatures or commitments for you. We send the question to you with the deadline and the bid item the prime referenced.</p>
+      <div class="row"><button class="pill primary" type="button" id="q2ok">I'll handle it</button><span class="status" id="q2s" role="status">Waiting for you · due Fri</span></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="t-h">
+  <div class="head"><div class="eyebrow">Partner program terms, in short</div><h2 id="t-h">US$87 a month, refundable for 12 months on request</h2></div>
+  <div class="terms">
+    <div class="term"><b>Monthly only</b><span>No annual or prepaid plans, no minimum term. <a href="https://billing.stripe.com/p/login/7sY4gBc4cdet3mwbJndnW00">Manage or cancel online</a> any time; Stripe emails you a sign-in link.</span></div>
+    <div class="term"><b>2 qualified alerts a month</b><span>Matched to your codes and area, sent at least 5 days before the due date. Fewer than 24 in 12 months and fees are refunded automatically.</span></div>
+    <div class="term"><b>12-month refund</b><span>Ask within 12 months of joining and all program fees paid come back. Once per company; your enrollment ends with the refund.</span></div>
+    <div class="term"><b>What we don't promise</b><span>No promise about any bid outcome or your sales, no priority in subcontracting, no affiliation with any agency.</span></div>
+  </div>
+  <p class="sep">The partner program is a paid information service, not a teaming agreement: joining does not make you Bastion's teaming partner or subcontractor, gives no priority in our teaming or subcontracting decisions, guarantees no bid outcome, and implies no affiliation with any government agency. A teaming agreement or subcontract for a specific bid is always its own document, signed by both companies. We confirm your line of business before you pay.</p>
+  <p class="sep">Full terms: <a href="/terms/member-v2.0.html">Membership terms and mutual confidentiality agreement (version member-v2.0)</a></p>
+
+  <div class="band">
+    <div><h2>Want your first month of alerts?</h2><p>Send your company name, industry and service area. We reply the same business day.</p></div>
+    <div class="acts"><a class="pill primary big" href="https://bastionserve.com/join">Join for US$87 a month</a><a class="pill big" href="https://portal.bastionserve.com/member">Partner login</a></div>
+  </div>
+</section>
+
+<section id="details" aria-labelledby="gov-h"><span id="contracting"></span>
+  <div class="head"><div class="eyebrow">For agencies and prime contractors</div><h2 id="gov-h">Government contracting with Bastion</h2>
+    <p>Bastion works as prime contractor and as subcontractor. Identifiers, what we deliver, how we team, and the inquiry form are below.</p></div>
+  <details class="gov" id="gov-details">
+    <summary><span>Identifiers, capabilities and teaming inquiry</span><span class="pill primary"><span class="more">Details</span><span class="less">Close</span></span></summary>
+    <div class="govbody">
 <div class="cred">
 SAM.gov Active · UEI YG65G9MUT8S4 · CAGE 9ZKD4<br>
 SBA-Certified SDVOSB / VOSB #98307 · California DVBE #2052517 · CA DGS Small Business &amp; Microbusiness<br>
@@ -105,18 +300,7 @@ PURECJ HOLDING LLC dba Bastion Supply &amp; Logistics · 8036 Privet Ln, Downey,
 </ul>
 <p class="note">Every teaming arrangement states in writing which part of the work Bastion performs. We don't lend a certification to work we aren't doing.</p>
 
-<h2 id="membership">Partner membership</h2>
-<p>For trade and service companies that want public bids matched to what they already do. Each month we send at least 2 public solicitations or Sources Sought notices that fit your NAICS codes and service area, at least 5 days before they are due, with the reasons they fit.</p>
-<ul class="plain">
-  <li><b>US$87 a month, monthly only.</b> No minimum term; cancel any time online at <a class="mail" href="https://billing.stripe.com/p/login/7sY4gBc4cdet3mwbJndnW00">Manage or cancel my membership</a> (Stripe emails you a sign-in link).</li>
-  <li><b>Refundable for 12 months on request.</b> Within 12 months of joining, if you ask, we refund all membership fees paid in those 12 months, once per company.</li>
-  <li><b>We confirm your line of business before you pay.</b> Start with the form below; we check your license, operating authority and past customers first.</li>
-  <li><b>Teaming is separate.</b> A teaming agreement or subcontract for a specific bid is always its own document, signed by both companies.</li>
-</ul>
-<p><a class="mail" href="https://portal.bastionserve.com/member">Member sign-in →</a> <span class="note">(members only: we email you a one-time login code)</span></p>
-<p class="note">Full text: <a class="mail" href="/terms/member-v2.0.html">Membership terms and mutual confidentiality agreement (version member-v2.0)</a>. We make no promise about any bid outcome.</p>
-
-<h2>Start a teaming conversation</h2>
+<h2 id="teaming">Start a teaming conversation</h2>
 <p class="note">Tell us the solicitation or the scope and what you need covered. If we're not the right fit, we'll say so.</p>
 <div class="card">
 <form action="https://formsubmit.co/charles@bastionserve.com" method="POST">
@@ -160,11 +344,64 @@ PURECJ HOLDING LLC dba Bastion Supply &amp; Logistics · 8036 Privet Ln, Downey,
 <a class="mail" href="mailto:charles@bastionserve.com">charles@bastionserve.com</a>
 or call <a class="mail" href="tel:+12137889999">(213) 788-9999</a>. We reply the same business day.</p>
 
-</div>
+    </div>
+  </details>
+</section>
 
-<footer class="bx-foot"><div class="bx-wrap">
-  PURECJ HOLDING LLC dba <span class="gold">Bastion Supply &amp; Logistics</span> &middot; 8036 Privet Ln, Downey, CA 90241 &middot; &copy; 2026<br>
-  FMCSA Broker of Property &mdash; Active &middot; USDOT #5796599 &middot; MC 64902043 &middot; SCAC BATC &middot; SDVOSB / DVBE certified
-</div></footer>
+<footer>
+  <span>PURECJ HOLDING LLC dba Bastion Supply &amp; Logistics · 8036 Privet Ln, Downey, CA 90241 · © 2026</span>
+  <span>FMCSA Broker of Property — Active · USDOT #5796599 · MC 64902043 · SCAC BATC · SDVOSB / DVBE certified</span>
+  <span>Opportunity examples on this page are illustrative. Alerts are drawn from public sources; check every requirement in the original solicitation before you bid.</span>
+</footer>
+</main>
+
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function $(id){return document.getElementById(id)}
+/* contracting details: open when linked to, or when a form field inside is targeted */
+var gd=$("gov-details");
+function openIfTargeted(){var h=location.hash;if(h==="#details"||h==="#teaming"||h==="#contracting"||h==="#gov-details"){gd.open=true;var t=document.getElementById(h.slice(1));if(t)setTimeout(function(){t.scrollIntoView()},60)}}
+openIfTargeted();window.addEventListener("hashchange",openIfTargeted);
+var links=document.querySelectorAll('a[href="#details"],a[href="#teaming"],a[href="#contracting"]');for(var i=0;i<links.length;i++)links[i].addEventListener("click",function(){gd.open=true});
+var LINES=[["Federal","Sources Sought · container drayage, port area"],["County","IFB · roll-off and dump hauling, public works yards"],["State DOT","IFB · custodial services, two maintenance stations"],["Federal","RFQ · grounds maintenance, regional medical center"],["City","IFB · base rock supply, annual requirements"],["Federal","RFQ · material handling equipment, warehouse"],["County","RFP · records system configuration and training"],["Federal","RFQ · process mapping, warehouse operations"],["State","IFB · class 2 aggregate base, highway project"],["County","RFQ · replacement parts, fleet maintenance shop"]];
+var ul=$("stream");LINES.concat(LINES).forEach(function(l){var li=document.createElement("li"),b=document.createElement("b");b.textContent=l[0];li.appendChild(b);li.appendChild(document.createTextNode(" · "+l[1]));ul.appendChild(li)});
+var OPPS=[
+ {ind:"Trucking & drayage",who:"Federal agency · Sources Sought",due:12,t:"On-call container drayage, port area to regional depot",s:92,c:[["ok","484110 matches"],["ok","Port of LA/LB in your area"],["ok","Small business: you qualify"],["ok","12 days left"]],r:"Suggested route: answer the sources-sought notice yourself. It shapes whether the agency sets the buy aside for small business."},
+ {ind:"Janitorial & facilities",who:"State transportation agency · IFB",due:14,t:"Custodial services, two maintenance stations",s:88,c:[["ok","561720 matches"],["ok","Both sites in Orange County"],["warn","DVBE goal: team with a DVBE firm"],["ok","14 days left"]],r:"Suggested route: bid as prime and meet the DVBE goal by teaming. Bastion is a certified DVBE."},
+ {ind:"Construction materials",who:"State DOT · primes soliciting supplier quotes",due:10,t:"Class 2 aggregate base and rock slope protection, highway project",s:85,c:[["ok","423320 matches"],["ok","Delivery within 60 mi of your yard"],["ok","Open to all suppliers"],["ok","10 days to prime bid date"]],r:"Suggested route: quote to the primes bidding it, on a line-by-line quote sheet on your letterhead."},
+ {ind:"IT & professional services",who:"Federal agency · RFQ",due:11,t:"Process mapping and SOP development, warehouse operations",s:87,c:[["ok","541614 matches"],["ok","Remote with two site visits"],["ok","Small business: you qualify"],["ok","11 days left"]],r:"Suggested route: bid as prime. The evaluation is best value, so plan your writing around the technical factors."}];
+var chks=[].slice.call(document.querySelectorAll("#checks .chk")),idx=0,paused=false,timers=[];
+function later(fn,ms){timers.push(setTimeout(fn,ms))}
+function countTo(el,to,ms){if(reduce){el.textContent=to;return}var t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/ms);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+function show(o,animate){
+  $("f-who").textContent=o.who;$("f-due").textContent="closes in "+o.due+" days";$("f-ind").textContent=o.ind;$("f-title").textContent=o.t;$("f-route").textContent=o.r;
+  chks.forEach(function(c,i){c.lastElementChild.textContent=o.c[i][1];c.className="chk"+(animate?"":" on"+(o.c[i][0]==="warn"?" warn":""))});
+  if(!animate){$("f-score").textContent=o.s;$("f-meter").style.width=o.s+"%";$("f-stamp").classList.add("on");return}
+  $("f-score").textContent="0";$("f-meter").style.width="0%";$("f-stamp").classList.remove("on");
+  chks.forEach(function(c,i){later(function(){c.classList.add("on");if(o.c[i][0]==="warn")c.classList.add("warn")},450+i*420)});
+  later(function(){countTo($("f-score"),o.s,800);$("f-meter").style.width=o.s+"%"},450+4*420);
+  later(function(){$("f-stamp").classList.add("on")},450+4*420+850);
+}
+function cycle(){if(paused)return;idx=(idx+1)%OPPS.length;show(OPPS[idx],true);later(cycle,6200)}
+show(OPPS[0],false);
+if(!reduce)later(function(){show(OPPS[0],true);later(cycle,6200)},900);
+$("pp").addEventListener("click",function(){
+  paused=!paused;$("pp").textContent=paused?"Play":"Pause";$("pp").setAttribute("aria-pressed",paused);
+  [].forEach.call(document.querySelectorAll(".stream ul,.sweep,.runner,.dot"),function(e){e.style.animationPlayState=paused?"paused":"running"});
+  if(paused){timers.forEach(clearTimeout);timers=[];show(OPPS[idx],false)}else later(cycle,1200);
+});
+if(!reduce&&"IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){countTo(e.target,+e.target.getAttribute("data-count"),700);io.unobserve(e.target)}})},{threshold:.6});
+  [].forEach.call(document.querySelectorAll("[data-count]"),function(n){io.observe(n)});
+  var el=$("typed"),full=el.textContent;
+  var io2=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io2.disconnect();var i=0;el.classList.add("caret");el.textContent="";(function t(){i+=2;el.textContent=full.slice(0,i);if(i<full.length)setTimeout(t,18);else el.classList.remove("caret")})()},{threshold:.7});
+  io2.observe(el);
+}
+$("q1ok").addEventListener("click",function(){$("q1s").textContent="Approved · ready for you to send from your own email";$("q1s").className="status done"});
+$("q1hold").addEventListener("click",function(){$("q1s").textContent="Sent back · it won't be proposed again";$("q1s").className="status held"});
+$("q2ok").addEventListener("click",function(){$("q2s").textContent="Marked as yours · reminder set for Thursday";$("q2s").className="status done"});
+})();
+</script>
 </body>
 </html>

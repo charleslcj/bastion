@@ -173,7 +173,7 @@ section.who{padding-top:72px}
 .ticks li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;display:grid;place-items:center}
 .dots li::before{content:"";position:absolute;left:6px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
 .pill.full{display:block;text-align:center;white-space:normal}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.trio .fact:nth-child(n+4){grid-column:span 1}@media(min-width:901px){.trio{grid-template-columns:repeat(6,minmax(0,1fr))}.trio .fact{grid-column:span 2}.trio .fact:nth-child(n+4){grid-column:span 3}}
 .trio .fact b{font-size:28px}
 .notdo{margin-top:16px;border:1px solid var(--line);border-radius:18px;padding:22px 24px}
 .notdo h3{margin-bottom:8px}
@@ -303,6 +303,8 @@ body{padding-bottom:76px}.bm-nums b{font-size:24px}}
         <li>Deadline reminders</li>
         <li>1 go/no-go review each quarter, when you ask</li>
         <li>Up to 2 bid packages every 12 months at no extra cost, for low-profit bids our rate card lists as fee-free (ask us before work starts whether yours qualifies)</li>
+        <li>Program price on bid work and after-award paperwork you order</li>
+        <li>First call on our time for help with your own bids</li>
         <li>Cancel anytime, our first-year refund, and our delivery check</li>
       </ul>
       <a class="pill primary big full" href="https://bastionserve.com/join">Start for US$87 a month</a>
@@ -319,23 +321,25 @@ body{padding-bottom:76px}.bm-nums b{font-size:24px}}
         <li>Extra go/no-go reviews</li>
         <li>After-award paperwork: invoice packages, insurance and roster tracking, work-order logs</li>
       </ul>
-      <p class="fine">Every quote shows what we'll do, a fixed price, and when it's due. You can say no.</p>
+      <p class="fine">Every written order shows what we'll do, a fixed price at our program price, what triggers payment, and when it's due. You can say no.</p>
       <a class="pill big full" href="tel:+12137889999">Ask about a bid · <span style="white-space:nowrap">(213) 788-9999</span></a>
     </div>
   </div>
 </section>
 
 <section id="why" aria-labelledby="why-h">
-  <div class="head"><div class="eyebrow">Why stay subscribed</div><h2 id="why-h">Your help renews every month</h2></div>
+  <div class="head"><div class="eyebrow">Why stay subscribed</div><h2 id="why-h">Our commitments to partners</h2><p>What Bastion commits to while you are subscribed. Each company still decides for itself whether to bid, team or sign an order.</p></div>
   <div class="trio">
     <div class="fact"><b>One subscription</b><span>covers every bid you go after. You never buy the program again for a new bid.</span></div>
     <div class="fact"><b class="mono">2+ a month</b><span>new matches, for as long as you're subscribed.</span></div>
     <div class="fact"><b>Renewing help</b><span>a go/no-go review every quarter, and up to 2 fee-free packages every 12 months for qualifying low-profit bids.</span></div>
+    <div class="fact"><b>Program price</b><span>bid work and after-award paperwork you order are billed at our program price, fixed in writing before you bid and kept even if you cancel later.</span></div>
+    <div class="fact"><b>First call on our time</b><span>when we have more requests than hours, subscribers' requests for help on their own bids are scheduled first. This is only about the order of our work.</span></div>
   </div>
   <div class="notdo">
     <h3>What subscribing does not do</h3>
     <ul>
-      <li>It doesn't help you get picked as our subcontractor when we bid as prime. We keep a written reason for every choice, and companies that don't subscribe are just as eligible.</li>
+      <li>It doesn't help you get picked as our subcontractor when we bid as prime. We keep a written reason for every choice, and companies that don't subscribe are just as eligible. Scheduling priority covers only the order of our work on your own bids.</li>
       <li>It doesn't make us legal partners, a joint venture, or a team on any bid. "Partner Program" is the name of the subscription. Teaming takes its own signed agreement for that bid.</li>
       <li>It doesn't connect you to any government agency. We aren't part of any agency or affiliated with one.</li>
       <li>It doesn't let you use our veteran-owned certifications. They belong to Bastion.</li>
@@ -348,8 +352,8 @@ body{padding-bottom:76px}.bm-nums b{font-size:24px}}
   <div class="head"><div class="eyebrow">Low risk</div><h2 id="rr-h">Easy to start. Easy to leave.</h2></div>
   <div class="terms">
     <div class="term"><b>No minimum term</b><span>Billed monthly. Cancel anytime in your portal, or <a href="https://billing.stripe.com/p/login/7sY4gBc4cdet3mwbJndnW00">manage billing online</a>; Stripe emails you a sign-in link.</span></div>
-    <div class="term"><b>First-year refund</b><span>Within 12 months of joining, ask with one click in your portal and we refund all program fees you paid in those 12 months. No questions asked, once per company. Project work billed at our program price is re-billed at our standard price, so you may owe the difference.</span></div>
-    <div class="term"><b>Delivery check</b><span>If we send you fewer than 24 qualifying matches over 12 months, we put you on the refund list ourselves. Once our owner approves, your program fees are refunded.</span></div>
+    <div class="term"><b>First-year refund</b><span>Within 12 months of joining, ask with one click in your portal and we refund all program fees you paid in those 12 months. No questions asked, once per company. Prices in orders you already signed stay as signed.</span></div>
+    <div class="term"><b>Delivery check</b><span>If we send you fewer than 24 qualifying matches over 12 months, we refund the program fees for that period without you asking, within 10 business days.</span></div>
     <div class="term"><b>Talk first if you like</b><span>Call <a href="tel:+12137889999">(213) 788-9999</a> or email <a href="mailto:charles@bastionserve.com">charles@bastionserve.com</a>. We confirm your line of business before you pay.</span></div>
   </div>
 </section>
@@ -363,21 +367,21 @@ body{padding-bottom:76px}.bm-nums b{font-size:24px}}
 <section id="faq" aria-labelledby="faq-h">
   <div class="head"><div class="eyebrow">Questions</div><h2 id="faq-h">Before you start</h2></div>
   <div class="faq">
-    <details open><summary>Do I pay again for each bid?</summary><p>No. You never buy the program again for a new bid. One subscription covers your matches, reminders, guides and included reviews, however many bids you go after. If you want us to manage a bid or handle paperwork after award, we quote that work in writing first, and you decide.</p></details>
+    <details open><summary>Do I pay again for each bid?</summary><p>No. You never buy the program again for a new bid. One subscription covers your matches, reminders, guides and included reviews, however many bids you go after. If you want us to manage a bid or handle paperwork after award, we put that work in a written order at our program price first, and you decide.</p></details>
     <details><summary>What counts as a match?</summary><p>A public bid (the government calls it a solicitation) or a Sources Sought notice (an early notice asking which companies can do the work). It must fit your trade codes (NAICS) and service area, and we send it at least 5 days before it's due. We only send notices we don't plan to bid on as prime ourselves.</p></details>
     <details><summary>Is bid management included in the $87?</summary><p>Mostly no. Two things are included: 1 go/no-go review each quarter, and up to 2 bid packages every 12 months for low-profit bids our rate card lists as fee-free. Other bid work and after-award paperwork are quoted in writing before we start. Quotes are a fixed price, never a percentage of your contract. You can say no.</p></details>
     <details><summary>Will this help me win?</summary><p>We can't promise any award, bid result or sales. The agency picks the winner. Our job is to send you bids that fit and, if you hire us, help you turn in a complete bid on time.</p></details>
-    <details><summary>If I subscribe, will you hire me as a subcontractor?</summary><p>Subscribing doesn't change that either way. When we bid as prime, we keep a written reason for every choice, and companies that don't subscribe are just as eligible. If we ever team up on a bid, we sign a separate agreement for it. From the day we first talk about teaming until that contract is closed out, your monthly fee stops, and fees you paid for that time go on our list to be paid back.</p></details>
+    <details><summary>If I subscribe, will you hire me as a subcontractor?</summary><p>Subscribing doesn't change that either way. When we bid as prime, we keep a written reason for every choice, and companies that don't subscribe are just as eligible. If we may hire you for our own team on a bid, we stop billing you from the first specific discussion and refund the unused part of that month within 10 business days; if our team wins with you on it, billing stays off through closeout. If you bid as prime and hire us as your subcontractor, your subscription can continue, and you never have to hire us. Any teaming is a separate signed agreement.</p></details>
     <details><summary>Is this a partnership? Are you part of the government?</summary><p>No and no. "Partner Program" is just the name of our subscription. It doesn't make us legal partners, a joint venture, or a team on any bid. We're a private company. We aren't part of any government agency or affiliated with one, and we can't get you special treatment from one.</p></details>
     <details><summary>Is this software or people?</summary><p>Both. Software checks new notices every day and helps us build cost models. A person on our team reviews every match before it reaches you and approves every answer we give you.</p></details>
-    <details><summary>How do I cancel or get a refund? Do I have to stay a year?</summary><p>You don't have to stay any set time. Cancel anytime in your portal. Within 12 months of joining, you can ask for a refund of all program fees you paid in those months: once per company, no questions asked. The project-price rule and the delivery check above also apply.</p></details>
+    <details><summary>How do I cancel or get a refund? Do I have to stay a year?</summary><p>You don't have to stay any set time. Cancel anytime in your portal. Within 12 months of joining, you can ask for a refund of all program fees you paid in those months: once per company, no questions asked. The delivery check above also applies, and prices in orders you already signed stay as signed.</p></details>
   </div>
 
   <div class="band">
     <div><h2>Ready to see public bids that fit your trade?</h2><p>US$87 billed monthly until you cancel. No minimum term. Bid help and after-award work are quoted separately, in writing.</p></div>
     <div class="acts"><a class="pill primary big" href="https://bastionserve.com/join">Start for US$87 a month</a><a class="pill big" href="tel:+12137889999">Talk to us first</a></div>
   </div>
-  <p class="sep">Full terms: <a href="/terms/partner-program-v2.1.html">Partner program terms and mutual confidentiality agreement (version partner-program-v2.1)</a>. Matches are drawn from public sources; check every requirement in the original solicitation before you bid.</p>
+  <p class="sep">Full terms: <a href="/terms/partner-program-v2.2.html">Partner Program terms and mutual confidentiality agreement (version partner-program-v2.2)</a>. Matches are drawn from public sources; check every requirement in the original solicitation before you bid.</p>
 </section>
 
 <section id="details" aria-labelledby="gov-h"><span id="contracting"></span>
